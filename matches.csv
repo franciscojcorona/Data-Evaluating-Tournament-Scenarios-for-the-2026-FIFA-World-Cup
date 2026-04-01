@@ -1,0 +1,501 @@
+WC,Round,Team A,Team B,Goals A,Goals B,Venue A,Venue B
+2002,Groups,France,Senegal,0,1,Neutral,Neutral
+2002,Groups,Uruguay,Denmark,1,2,Neutral,Neutral
+2002,Groups,Denmark,Senegal,1,1,Neutral,Neutral
+2002,Groups,France,Uruguay,0,0,Neutral,Neutral
+2002,Groups,Denmark,France,2,0,Neutral,Neutral
+2002,Groups,Senegal,Uruguay,3,3,Neutral,Neutral
+2002,Groups,Paraguay,South Africa,2,2,Neutral,Neutral
+2002,Groups,Spain,Slovenia,3,1,Neutral,Neutral
+2002,Groups,Spain,Paraguay,3,1,Neutral,Neutral
+2002,Groups,South Africa,Slovenia,1,0,Neutral,Neutral
+2002,Groups,South Africa,Spain,2,3,Neutral,Neutral
+2002,Groups,Slovenia,Paraguay,1,3,Neutral,Neutral
+2002,Groups,Brazil,Turkey,2,1,Neutral,Neutral
+2002,Groups,PR China,Costa Rica,0,2,Neutral,Neutral
+2002,Groups,Brazil,PR China,4,0,Neutral,Neutral
+2002,Groups,Costa Rica,Turkey,1,1,Neutral,Neutral
+2002,Groups,Costa Rica,Brazil,2,5,Neutral,Neutral
+2002,Groups,Turkey,PR China,3,0,Neutral,Neutral
+2002,Groups,Korea Republic,Poland,2,0,Home,Away
+2002,Groups,USA,Portugal,3,2,Neutral,Neutral
+2002,Groups,Korea Republic,USA,1,1,Home,Away
+2002,Groups,Portugal,Poland,4,0,Neutral,Neutral
+2002,Groups,Portugal,Korea Republic,0,1,Away,Home
+2002,Groups,Poland,USA,3,1,Neutral,Neutral
+2002,Groups,Republic of Ireland,Cameroon,1,1,Neutral,Neutral
+2002,Groups,Germany,Saudi Arabia,8,0,Neutral,Neutral
+2002,Groups,Germany,Republic of Ireland,1,1,Neutral,Neutral
+2002,Groups,Cameroon,Saudi Arabia,1,0,Neutral,Neutral
+2002,Groups,Cameroon,Germany,0,2,Neutral,Neutral
+2002,Groups,Saudi Arabia,Republic of Ireland,0,3,Neutral,Neutral
+2002,Groups,Argentina,Nigeria,1,0,Neutral,Neutral
+2002,Groups,England,Sweden,1,1,Neutral,Neutral
+2002,Groups,Sweden,Nigeria,2,1,Neutral,Neutral
+2002,Groups,Argentina,England,0,1,Neutral,Neutral
+2002,Groups,Sweden,Argentina,1,1,Neutral,Neutral
+2002,Groups,Nigeria,England,0,0,Neutral,Neutral
+2002,Groups,Croatia,Mexico,0,1,Neutral,Neutral
+2002,Groups,Italy,Ecuador,2,0,Neutral,Neutral
+2002,Groups,Italy,Croatia,1,2,Neutral,Neutral
+2002,Groups,Mexico,Ecuador,2,1,Neutral,Neutral
+2002,Groups,Mexico,Italy,1,1,Neutral,Neutral
+2002,Groups,Ecuador,Croatia,1,0,Neutral,Neutral
+2002,Groups,Japan,Belgium,2,2,Neutral,Neutral
+2002,Groups,Russia,Tunisia,2,0,Neutral,Neutral
+2002,Groups,Japan,Russia,1,0,Neutral,Neutral
+2002,Groups,Tunisia,Belgium,1,1,Neutral,Neutral
+2002,Groups,Tunisia,Japan,0,2,Neutral,Neutral
+2002,Groups,Belgium,Russia,3,2,Neutral,Neutral
+2002,Round of 16,Germany,Paraguay,1,0,Neutral,Neutral
+2002,Round of 16,Denmark,England,0,3,Neutral,Neutral
+2002,Round of 16,Sweden,Senegal,1,2,Neutral,Neutral
+2002,Round of 16,Spain,Republic of Ireland,1,1,Neutral,Neutral
+2002,Round of 16,Mexico,USA,0,2,Neutral,Neutral
+2002,Round of 16,Brazil,Belgium,2,0,Neutral,Neutral
+2002,Round of 16,Japan,Turkey,0,1,Neutral,Neutral
+2002,Round of 16,Korea Republic,Italy,2,1,Home,Away
+2002,Quarter-finals,England,Brazil,1,2,Neutral,Neutral
+2002,Quarter-finals,Germany,USA,1,0,Neutral,Neutral
+2002,Quarter-finals,Spain,Korea Republic,0,0,Away,Home
+2002,Quarter-finals,Senegal,Turkey,0,1,Neutral,Neutral
+2002,Semi-finals,Germany,Korea Republic,1,0,Neutral,Neutral
+2002,Semi-finals,Brazil,Turkey,1,0,Neutral,Neutral
+2002,Third place play-off,Korea Republic,Turkey,2,3,Home,Away
+2002,Final,Germany,Brazil,0,2,Neutral,Neutral
+2006,Groups,Germany,Costa Rica,4,2,Home,Away
+2006,Groups,Poland,Ecuador,0,2,Neutral,Neutral
+2006,Groups,Germany,Poland,1,0,Home,Away
+2006,Groups,Ecuador,Costa Rica,3,0,Neutral,Neutral
+2006,Groups,Ecuador,Germany,0,3,Away,Home
+2006,Groups,Costa Rica,Poland,1,2,Neutral,Neutral
+2006,Groups,England,Paraguay,1,0,Neutral,Neutral
+2006,Groups,Trinidad and Tobago,Sweden,0,0,Neutral,Neutral
+2006,Groups,England,Trinidad and Tobago,2,0,Neutral,Neutral
+2006,Groups,Sweden,Paraguay,1,0,Neutral,Neutral
+2006,Groups,Sweden,England,2,2,Neutral,Neutral
+2006,Groups,Paraguay,Trinidad and Tobago,2,0,Neutral,Neutral
+2006,Groups,Argentina,Ivory Coast,2,1,Neutral,Neutral
+2006,Groups,Serbia and Montenegro,Netherlands,0,1,Neutral,Neutral
+2006,Groups,Argentina,Serbia and Montenegro,6,0,Neutral,Neutral
+2006,Groups,Netherlands,Ivory Coast,2,1,Neutral,Neutral
+2006,Groups,Netherlands,Argentina,0,0,Neutral,Neutral
+2006,Groups,Ivory Coast,Serbia and Montenegro,3,2,Neutral,Neutral
+2006,Groups,Mexico,Iran,3,1,Neutral,Neutral
+2006,Groups,Angola,Portugal,0,1,Neutral,Neutral
+2006,Groups,Mexico,Angola,0,0,Neutral,Neutral
+2006,Groups,Portugal,Iran,2,0,Neutral,Neutral
+2006,Groups,Portugal,Mexico,2,1,Neutral,Neutral
+2006,Groups,Iran,Angola,1,1,Neutral,Neutral
+2006,Groups,USA,Czech Republic,0,3,Neutral,Neutral
+2006,Groups,Italy,Ghana,2,0,Neutral,Neutral
+2006,Groups,Czech Republic,Ghana,0,2,Neutral,Neutral
+2006,Groups,Italy,USA,1,1,Neutral,Neutral
+2006,Groups,Czech Republic,Italy,0,2,Neutral,Neutral
+2006,Groups,Ghana,USA,2,1,Neutral,Neutral
+2006,Groups,Australia,Japan,3,1,Neutral,Neutral
+2006,Groups,Brazil,Croatia,1,0,Neutral,Neutral
+2006,Groups,Japan,Croatia,0,0,Neutral,Neutral
+2006,Groups,Brazil,Australia,2,0,Neutral,Neutral
+2006,Groups,Japan,Brazil,1,4,Neutral,Neutral
+2006,Groups,Croatia,Australia,2,2,Neutral,Neutral
+2006,Groups,Korea Republic,Togo,2,1,Neutral,Neutral
+2006,Groups,France,Switzerland,0,0,Neutral,Neutral
+2006,Groups,France,Korea Republic,1,1,Neutral,Neutral
+2006,Groups,Togo,Switzerland,0,2,Neutral,Neutral
+2006,Groups,Togo,France,0,2,Neutral,Neutral
+2006,Groups,Switzerland,Korea Republic,2,0,Neutral,Neutral
+2006,Groups,Spain,Ukraine,4,0,Neutral,Neutral
+2006,Groups,Tunisia,Saudi Arabia,2,2,Neutral,Neutral
+2006,Groups,Saudi Arabia,Ukraine,0,4,Neutral,Neutral
+2006,Groups,Spain,Tunisia,3,1,Neutral,Neutral
+2006,Groups,Saudi Arabia,Spain,0,1,Neutral,Neutral
+2006,Groups,Ukraine,Tunisia,1,0,Neutral,Neutral
+2006,Round of 16,Germany,Sweden,2,0,Home,Away
+2006,Round of 16,Argentina,Mexico,2,1,Neutral,Neutral
+2006,Round of 16,England,Ecuador,1,0,Neutral,Neutral
+2006,Round of 16,Portugal,Netherlands,1,0,Neutral,Neutral
+2006,Round of 16,Italy,Australia,1,0,Neutral,Neutral
+2006,Round of 16,Switzerland,Ukraine,0,0,Neutral,Neutral
+2006,Round of 16,Brazil,Ghana,3,0,Neutral,Neutral
+2006,Round of 16,Spain,France,1,3,Neutral,Neutral
+2006,Quarter-finals,Germany,Argentina,1,1,Home,Away
+2006,Quarter-finals,Italy,Ukraine,3,0,Neutral,Neutral
+2006,Quarter-finals,England,Portugal,0,0,Neutral,Neutral
+2006,Quarter-finals,Brazil,France,0,1,Neutral,Neutral
+2006,Semi-finals,Germany,Italy,0,2,Home,Away
+2006,Semi-finals,Portugal,France,0,1,Neutral,Neutral
+2006,Third place play-off,Germany,Portugal,3,1,Home,Away
+2006,Final,Italy,France,1,1,Neutral,Neutral
+2010,Groups,South Africa,Mexico,1,1,Home,Away
+2010,Groups,Uruguay,France,0,0,Neutral,Neutral
+2010,Groups,South Africa,Uruguay,0,3,Home,Away
+2010,Groups,France,Mexico,0,2,Neutral,Neutral
+2010,Groups,Mexico,Uruguay,0,1,Neutral,Neutral
+2010,Groups,France,South Africa,1,2,Away,Home
+2010,Groups,Korea Republic,Greece,2,0,Neutral,Neutral
+2010,Groups,Argentina,Nigeria,1,0,Neutral,Neutral
+2010,Groups,Argentina,Korea Republic,4,1,Neutral,Neutral
+2010,Groups,Greece,Nigeria,2,1,Neutral,Neutral
+2010,Groups,Nigeria,Korea Republic,2,2,Neutral,Neutral
+2010,Groups,Greece,Argentina,0,2,Neutral,Neutral
+2010,Groups,England,USA,1,1,Neutral,Neutral
+2010,Groups,Algeria,Slovenia,0,1,Neutral,Neutral
+2010,Groups,Slovenia,USA,2,2,Neutral,Neutral
+2010,Groups,England,Algeria,0,0,Neutral,Neutral
+2010,Groups,Slovenia,England,0,1,Neutral,Neutral
+2010,Groups,USA,Algeria,1,0,Neutral,Neutral
+2010,Groups,Serbia,Ghana,0,1,Neutral,Neutral
+2010,Groups,Germany,Australia,4,0,Neutral,Neutral
+2010,Groups,Germany,Serbia,0,1,Neutral,Neutral
+2010,Groups,Ghana,Australia,1,1,Neutral,Neutral
+2010,Groups,Ghana,Germany,0,1,Neutral,Neutral
+2010,Groups,Australia,Serbia,2,1,Neutral,Neutral
+2010,Groups,Netherlands,Denmark,2,0,Neutral,Neutral
+2010,Groups,Japan,Cameroon,1,0,Neutral,Neutral
+2010,Groups,Netherlands,Japan,1,0,Neutral,Neutral
+2010,Groups,Cameroon,Denmark,1,2,Neutral,Neutral
+2010,Groups,Denmark,Japan,1,3,Neutral,Neutral
+2010,Groups,Cameroon,Netherlands,1,2,Neutral,Neutral
+2010,Groups,Italy,Paraguay,1,1,Neutral,Neutral
+2010,Groups,New Zealand,Slovakia,1,1,Neutral,Neutral
+2010,Groups,Slovakia,Paraguay,0,2,Neutral,Neutral
+2010,Groups,Italy,New Zealand,1,1,Neutral,Neutral
+2010,Groups,Slovakia,Italy,3,2,Neutral,Neutral
+2010,Groups,Paraguay,New Zealand,0,0,Neutral,Neutral
+2010,Groups,Ivory Coast,Portugal,0,0,Neutral,Neutral
+2010,Groups,Brazil,North Korea,2,1,Neutral,Neutral
+2010,Groups,Brazil,Ivory Coast,3,1,Neutral,Neutral
+2010,Groups,Portugal,North Korea,7,0,Neutral,Neutral
+2010,Groups,Portugal,Brazil,0,0,Neutral,Neutral
+2010,Groups,North Korea,Ivory Coast,0,3,Neutral,Neutral
+2010,Groups,Honduras,Chile,0,1,Neutral,Neutral
+2010,Groups,Spain,Switzerland,0,1,Neutral,Neutral
+2010,Groups,Chile,Switzerland,1,0,Neutral,Neutral
+2010,Groups,Spain,Honduras,2,0,Neutral,Neutral
+2010,Groups,Chile,Spain,1,2,Neutral,Neutral
+2010,Groups,Switzerland,Honduras,0,0,Neutral,Neutral
+2010,Round of 16,Uruguay,Korea Republic,2,1,Neutral,Neutral
+2010,Round of 16,USA,Ghana,1,2,Neutral,Neutral
+2010,Round of 16,Germany,England,4,1,Neutral,Neutral
+2010,Round of 16,Argentina,Mexico,3,1,Neutral,Neutral
+2010,Round of 16,Netherlands,Slovakia,2,1,Neutral,Neutral
+2010,Round of 16,Brazil,Chile,3,0,Neutral,Neutral
+2010,Round of 16,Paraguay,Japan,0,0,Neutral,Neutral
+2010,Round of 16,Spain,Portugal,1,0,Neutral,Neutral
+2010,Quarter-finals,Netherlands,Brazil,2,1,Neutral,Neutral
+2010,Quarter-finals,Uruguay,Ghana,1,1,Neutral,Neutral
+2010,Quarter-finals,Argentina,Germany,0,4,Neutral,Neutral
+2010,Quarter-finals,Paraguay,Spain,0,1,Neutral,Neutral
+2010,Semi-finals,Uruguay,Netherlands,2,3,Neutral,Neutral
+2010,Semi-finals,Germany,Spain,0,1,Neutral,Neutral
+2010,Third place play-off,Uruguay,Germany,2,3,Neutral,Neutral
+2010,Final,Netherlands,Spain,0,1,Neutral,Neutral
+2014,Groups,Brazil,Croatia,3,1,Home,Away
+2014,Groups,Mexico,Cameroon,1,0,Neutral,Neutral
+2014,Groups,Brazil,Mexico,0,0,Home,Away
+2014,Groups,Cameroon,Croatia,0,4,Neutral,Neutral
+2014,Groups,Cameroon,Brazil,1,4,Away,Home
+2014,Groups,Croatia,Mexico,1,3,Neutral,Neutral
+2014,Groups,Spain,Netherlands,1,5,Neutral,Neutral
+2014,Groups,Chile,Australia,3,1,Neutral,Neutral
+2014,Groups,Australia,Netherlands,2,3,Neutral,Neutral
+2014,Groups,Spain,Chile,0,2,Neutral,Neutral
+2014,Groups,Australia,Spain,0,3,Neutral,Neutral
+2014,Groups,Netherlands,Chile,2,0,Neutral,Neutral
+2014,Groups,Colombia,Greece,3,0,Neutral,Neutral
+2014,Groups,Ivory Coast,Japan,2,1,Neutral,Neutral
+2014,Groups,Colombia,Ivory Coast,2,1,Neutral,Neutral
+2014,Groups,Japan,Greece,0,0,Neutral,Neutral
+2014,Groups,Japan,Colombia,1,4,Neutral,Neutral
+2014,Groups,Greece,Ivory Coast,2,1,Neutral,Neutral
+2014,Groups,Uruguay,Costa Rica,1,3,Neutral,Neutral
+2014,Groups,England,Italy,1,2,Neutral,Neutral
+2014,Groups,Uruguay,England,2,1,Neutral,Neutral
+2014,Groups,Italy,Costa Rica,0,1,Neutral,Neutral
+2014,Groups,Italy,Uruguay,0,1,Neutral,Neutral
+2014,Groups,Costa Rica,England,0,0,Neutral,Neutral
+2014,Groups,Switzerland,Ecuador,2,1,Neutral,Neutral
+2014,Groups,France,Honduras,3,0,Neutral,Neutral
+2014,Groups,Switzerland,France,2,5,Neutral,Neutral
+2014,Groups,Honduras,Ecuador,1,2,Neutral,Neutral
+2014,Groups,Honduras,Switzerland,0,3,Neutral,Neutral
+2014,Groups,Ecuador,France,0,0,Neutral,Neutral
+2014,Groups,Argentina,Bosnia and Herzegovina,2,1,Neutral,Neutral
+2014,Groups,Iran,Nigeria,0,0,Neutral,Neutral
+2014,Groups,Argentina,Iran,1,0,Neutral,Neutral
+2014,Groups,Nigeria,Bosnia and Herzegovina,1,0,Neutral,Neutral
+2014,Groups,Nigeria,Argentina,2,3,Neutral,Neutral
+2014,Groups,Bosnia and Herzegovina,Iran,3,1,Neutral,Neutral
+2014,Groups,Germany,Portugal,4,0,Neutral,Neutral
+2014,Groups,Ghana,USA,1,2,Neutral,Neutral
+2014,Groups,Germany,Ghana,2,2,Neutral,Neutral
+2014,Groups,USA,Portugal,2,2,Neutral,Neutral
+2014,Groups,USA,Germany,0,1,Neutral,Neutral
+2014,Groups,Portugal,Ghana,2,1,Neutral,Neutral
+2014,Groups,Belgium,Algeria,2,1,Neutral,Neutral
+2014,Groups,Russia,Korea Republic,1,1,Neutral,Neutral
+2014,Groups,Belgium,Russia,1,0,Neutral,Neutral
+2014,Groups,Korea Republic,Algeria,2,4,Neutral,Neutral
+2014,Groups,Korea Republic,Belgium,0,1,Neutral,Neutral
+2014,Groups,Algeria,Russia,1,1,Neutral,Neutral
+2014,Round of 16,Brazil,Chile,1,1,Home,Away
+2014,Round of 16,Colombia,Uruguay,2,0,Neutral,Neutral
+2014,Round of 16,Netherlands,Mexico,2,1,Neutral,Neutral
+2014,Round of 16,Costa Rica,Greece,1,1,Neutral,Neutral
+2014,Round of 16,France,Nigeria,2,0,Neutral,Neutral
+2014,Round of 16,Germany,Algeria,2,1,Neutral,Neutral
+2014,Round of 16,Argentina,Switzerland,1,0,Neutral,Neutral
+2014,Round of 16,Belgium,USA,2,1,Neutral,Neutral
+2014,Quarter-finals,France,Germany,0,1,Neutral,Neutral
+2014,Quarter-finals,Brazil,Colombia,2,1,Home,Away
+2014,Quarter-finals,Argentina,Belgium,1,0,Neutral,Neutral
+2014,Quarter-finals,Netherlands,Costa Rica,0,0,Neutral,Neutral
+2014,Semi-finals,Brazil,Germany,1,7,Home,Away
+2014,Semi-finals,Netherlands,Argentina,0,0,Neutral,Neutral
+2014,Third place play-off,Brazil,Netherlands,0,3,Home,Away
+2014,Final,Germany,Argentina,1,0,Neutral,Neutral
+1994,Groups,USA,Switzerland,1,1,Home,Away
+1994,Groups,Colombia,Romania,1,3,Neutral,Neutral
+1994,Groups,Romania,Switzerland,1,4,Neutral,Neutral
+1994,Groups,USA,Colombia,2,1,Home,Away
+1994,Groups,Switzerland,Colombia,0,2,Neutral,Neutral
+1994,Groups,USA,Romania,0,1,Home,Away
+1994,Groups,Cameroon,Sweden,2,2,Neutral,Neutral
+1994,Groups,Brazil,Russia,2,0,Neutral,Neutral
+1994,Groups,Brazil,Cameroon,3,0,Neutral,Neutral
+1994,Groups,Sweden,Russia,3,1,Neutral,Neutral
+1994,Groups,Russia,Cameroon,6,1,Neutral,Neutral
+1994,Groups,Brazil,Sweden,1,1,Neutral,Neutral
+1994,Groups,Germany,Bolivia,1,0,Neutral,Neutral
+1994,Groups,Spain,Korea Republic,2,2,Neutral,Neutral
+1994,Groups,Germany,Spain,1,1,Neutral,Neutral
+1994,Groups,Korea Republic,Bolivia,0,0,Neutral,Neutral
+1994,Groups,Bolivia,Spain,1,3,Neutral,Neutral
+1994,Groups,Germany,Korea Republic,3,2,Neutral,Neutral
+1994,Groups,Argentina,Greece,4,0,Neutral,Neutral
+1994,Groups,Nigeria,Bulgaria,3,0,Neutral,Neutral
+1994,Groups,Argentina,Nigeria,2,1,Neutral,Neutral
+1994,Groups,Bulgaria,Greece,4,0,Neutral,Neutral
+1994,Groups,Argentina,Bulgaria,0,2,Neutral,Neutral
+1994,Groups,Greece,Nigeria,0,2,Neutral,Neutral
+1994,Groups,Italy,Republic of Ireland,0,1,Neutral,Neutral
+1994,Groups,Norway,Mexico,1,0,Neutral,Neutral
+1994,Groups,Italy,Norway,1,0,Neutral,Neutral
+1994,Groups,Mexico,Republic of Ireland,2,1,Neutral,Neutral
+1994,Groups,Italy,Mexico,1,1,Neutral,Neutral
+1994,Groups,Republic of Ireland,Norway,0,0,Neutral,Neutral
+1994,Groups,Belgium,Morocco,1,0,Neutral,Neutral
+1994,Groups,Netherlands,Saudi Arabia,2,1,Neutral,Neutral
+1994,Groups,Saudi Arabia,Morocco,2,1,Neutral,Neutral
+1994,Groups,Belgium,Netherlands,1,0,Neutral,Neutral
+1994,Groups,Belgium,Saudi Arabia,0,1,Neutral,Neutral
+1994,Groups,Morocco,Netherlands,1,2,Neutral,Neutral
+1994,Round of 16,Germany,Belgium,3,2,Neutral,Neutral
+1994,Round of 16,Spain,Switzerland,3,0,Neutral,Neutral
+1994,Round of 16,Saudi Arabia,Sweden,1,3,Neutral,Neutral
+1994,Round of 16,Romania,Argentina,3,2,Neutral,Neutral
+1994,Round of 16,Netherlands,Republic of Ireland,2,0,Neutral,Neutral
+1994,Round of 16,Brazil,USA,1,0,Away,Home
+1994,Round of 16,Nigeria,Italy,1,2,Neutral,Neutral
+1994,Round of 16,Mexico,Bulgaria,1,1,Neutral,Neutral
+1994,Quarter-finals,Italy,Spain,2,1,Neutral,Neutral
+1994,Quarter-finals,Netherlands,Brazil,2,3,Neutral,Neutral
+1994,Quarter-finals,Bulgaria,Germany,2,1,Neutral,Neutral
+1994,Quarter-finals,Romania,Sweden,2,2,Neutral,Neutral
+1994,Semi-finals,Bulgaria,Italy,1,2,Neutral,Neutral
+1994,Semi-finals,Sweden,Brazil,0,1,Neutral,Neutral
+1994,Third place play-off,Sweden,Bulgaria,4,0,Neutral,Neutral
+1994,Final,Brazil,Italy,0,0,Neutral,Neutral
+1998,Groups,Brazil,Scotland,2,1,Neutral,Neutral
+1998,Groups,Morocco,Norway,2,2,Neutral,Neutral
+1998,Groups,Scotland,Norway,1,1,Neutral,Neutral
+1998,Groups,Brazil,Morocco,3,0,Neutral,Neutral
+1998,Groups,Brazil,Norway,1,2,Neutral,Neutral
+1998,Groups,Scotland,Morocco,0,3,Neutral,Neutral
+1998,Groups,Italy,Chile,2,2,Neutral,Neutral
+1998,Groups,Cameroon,Austria,1,1,Neutral,Neutral
+1998,Groups,Chile,Austria,1,1,Neutral,Neutral
+1998,Groups,Italy,Cameroon,3,0,Neutral,Neutral
+1998,Groups,Italy,Austria,2,1,Neutral,Neutral
+1998,Groups,Chile,Cameroon,1,1,Neutral,Neutral
+1998,Groups,Saudi Arabia,Denmark,0,1,Neutral,Neutral
+1998,Groups,France,South Africa,3,0,Home,Away
+1998,Groups,South Africa,Denmark,1,1,Neutral,Neutral
+1998,Groups,France,Saudi Arabia,4,0,Home,Away
+1998,Groups,France,Denmark,2,1,Home,Away
+1998,Groups,South Africa,Saudi Arabia,2,2,Neutral,Neutral
+1998,Groups,Paraguay,Bulgaria,0,0,Neutral,Neutral
+1998,Groups,Spain,Nigeria,2,3,Neutral,Neutral
+1998,Groups,Nigeria,Bulgaria,1,0,Neutral,Neutral
+1998,Groups,Spain,Paraguay,0,0,Neutral,Neutral
+1998,Groups,Nigeria,Paraguay,1,3,Neutral,Neutral
+1998,Groups,Spain,Bulgaria,6,1,Neutral,Neutral
+1998,Groups,Korea Republic,Mexico,1,3,Neutral,Neutral
+1998,Groups,Netherlands,Belgium,0,0,Neutral,Neutral
+1998,Groups,Belgium,Mexico,2,2,Neutral,Neutral
+1998,Groups,Netherlands,Korea Republic,5,0,Neutral,Neutral
+1998,Groups,Netherlands,Mexico,2,2,Neutral,Neutral
+1998,Groups,Belgium,Korea Republic,1,1,Neutral,Neutral
+1998,Groups,Yugoslavia,Iran,1,0,Neutral,Neutral
+1998,Groups,Germany,USA,2,0,Neutral,Neutral
+1998,Groups,Germany,Yugoslavia,2,2,Neutral,Neutral
+1998,Groups,USA,Iran,1,2,Neutral,Neutral
+1998,Groups,USA,Yugoslavia,0,1,Neutral,Neutral
+1998,Groups,Germany,Iran,2,0,Neutral,Neutral
+1998,Groups,England,Tunisia,2,0,Neutral,Neutral
+1998,Groups,Romania,Colombia,1,0,Neutral,Neutral
+1998,Groups,Colombia,Tunisia,1,0,Neutral,Neutral
+1998,Groups,Romania,England,2,1,Neutral,Neutral
+1998,Groups,Colombia,England,0,2,Neutral,Neutral
+1998,Groups,Romania,Tunisia,1,1,Neutral,Neutral
+1998,Groups,Argentina,Japan,1,0,Neutral,Neutral
+1998,Groups,Jamaica,Croatia,1,3,Neutral,Neutral
+1998,Groups,Japan,Croatia,0,1,Neutral,Neutral
+1998,Groups,Argentina,Jamaica,5,0,Neutral,Neutral
+1998,Groups,Argentina,Croatia,1,0,Neutral,Neutral
+1998,Groups,Japan,Jamaica,1,2,Neutral,Neutral
+1998,Round of 16,Italy,Norway,1,0,Neutral,Neutral
+1998,Round of 16,Brazil,Chile,4,1,Neutral,Neutral
+1998,Round of 16,France,Paraguay,1,0,Home,Away
+1998,Round of 16,Nigeria,Denmark,1,4,Neutral,Neutral
+1998,Round of 16,Germany,Mexico,2,1,Neutral,Neutral
+1998,Round of 16,Netherlands,Yugoslavia,2,1,Neutral,Neutral
+1998,Round of 16,Romania,Croatia,0,1,Neutral,Neutral
+1998,Round of 16,Argentina,England,2,2,Neutral,Neutral
+1998,Quarter-finals,Italy,France,0,0,Away,Home
+1998,Quarter-finals,Brazil,Denmark,3,2,Neutral,Neutral
+1998,Quarter-finals,Netherlands,Argentina,2,1,Neutral,Neutral
+1998,Quarter-finals,Germany,Croatia,0,3,Neutral,Neutral
+1998,Semi-finals,Brazil,Netherlands,1,1,Neutral,Neutral
+1998,Semi-finals,France,Croatia,2,1,Home,Away
+1998,Third place play-off,Netherlands,Croatia,1,2,Neutral,Neutral
+1998,Final,Brazil,France,0,3,Away,Home
+2018,Groups,Russia,Saudi Arabia,5,0,Home,Away
+2018,Groups,Egypt,Uruguay,0,1,Neutral,Neutral
+2018,Groups,Russia,Egypt,3,1,Home,Away
+2018,Groups,Uruguay,Saudi Arabia,1,0,Neutral,Neutral
+2018,Groups,Uruguay,Russia,3,0,Away,Home
+2018,Groups,Saudi Arabia,Egypt,2,1,Neutral,Neutral
+2018,Groups,Morocco,Iran,0,1,Neutral,Neutral
+2018,Groups,Portugal,Spain,3,3,Neutral,Neutral
+2018,Groups,Portugal,Morocco,1,0,Neutral,Neutral
+2018,Groups,Iran,Spain,0,1,Neutral,Neutral
+2018,Groups,Iran,Portugal,1,1,Neutral,Neutral
+2018,Groups,Spain,Morocco,2,2,Neutral,Neutral
+2018,Groups,France,Australia,2,1,Neutral,Neutral
+2018,Groups,Peru,Denmark,0,1,Neutral,Neutral
+2018,Groups,Denmark,Australia,1,1,Neutral,Neutral
+2018,Groups,France,Peru,1,0,Neutral,Neutral
+2018,Groups,Denmark,France,0,0,Neutral,Neutral
+2018,Groups,Australia,Peru,0,2,Neutral,Neutral
+2018,Groups,Argentina,Iceland,1,1,Neutral,Neutral
+2018,Groups,Croatia,Nigeria,2,0,Neutral,Neutral
+2018,Groups,Argentina,Croatia,0,3,Neutral,Neutral
+2018,Groups,Nigeria,Iceland,2,0,Neutral,Neutral
+2018,Groups,Nigeria,Argentina,1,2,Neutral,Neutral
+2018,Groups,Iceland,Croatia,1,2,Neutral,Neutral
+2018,Groups,Costa Rica,Serbia,0,1,Neutral,Neutral
+2018,Groups,Brazil,Switzerland,1,1,Neutral,Neutral
+2018,Groups,Brazil,Costa Rica,2,0,Neutral,Neutral
+2018,Groups,Serbia,Switzerland,1,2,Neutral,Neutral
+2018,Groups,Serbia,Brazil,0,2,Neutral,Neutral
+2018,Groups,Switzerland,Costa Rica,2,2,Neutral,Neutral
+2018,Groups,Germany,Mexico,0,1,Neutral,Neutral
+2018,Groups,Sweden,Korea Republic,1,0,Neutral,Neutral
+2018,Groups,Korea Republic,Mexico,1,2,Neutral,Neutral
+2018,Groups,Germany,Sweden,2,1,Neutral,Neutral
+2018,Groups,Korea Republic,Germany,2,0,Neutral,Neutral
+2018,Groups,Mexico,Sweden,0,3,Neutral,Neutral
+2018,Groups,Belgium,Panama,3,0,Neutral,Neutral
+2018,Groups,Tunisia,England,1,2,Neutral,Neutral
+2018,Groups,Belgium,Tunisia,5,2,Neutral,Neutral
+2018,Groups,England,Panama,6,1,Neutral,Neutral
+2018,Groups,England,Belgium,0,1,Neutral,Neutral
+2018,Groups,Panama,Tunisia,1,2,Neutral,Neutral
+2018,Groups,Colombia,Japan,1,2,Neutral,Neutral
+2018,Groups,Poland,Senegal,1,2,Neutral,Neutral
+2018,Groups,Japan,Senegal,2,2,Neutral,Neutral
+2018,Groups,Poland,Colombia,0,3,Neutral,Neutral
+2018,Groups,Japan,Poland,0,1,Neutral,Neutral
+2018,Groups,Senegal,Colombia,0,1,Neutral,Neutral
+2018,Round of 16,France,Argentina,4,3,Neutral,Neutral
+2018,Round of 16,Uruguay,Poland,2,1,Neutral,Neutral
+2018,Round of 16,Spain,Russia,1,1,Away,Home
+2018,Round of 16,Croatia,Denmark,1,1,Neutral,Neutral
+2018,Round of 16,Brazil,Mexico,2,0,Neutral,Neutral
+2018,Round of 16,Belgium,Japan,3,2,Neutral,Neutral
+2018,Round of 16,Sweden,Switzerland,1,0,Neutral,Neutral
+2018,Round of 16,Colombia,England,1,1,Neutral,Neutral
+2018,Quarter-finals,Uruguay,France,0,2,Neutral,Neutral
+2018,Quarter-finals,Brazil,Belgium,1,2,Neutral,Neutral
+2018,Quarter-finals,Sweden,England,0,2,Neutral,Neutral
+2018,Quarter-finals,Russia,Croatia,2,2,Home,Away
+2018,Semi-finals,France,Belgium,1,0,Neutral,Neutral
+2018,Semi-finals,Croatia,England,2,1,Neutral,Neutral
+2018,Third place play-off,Belgium,England,2,0,Neutral,Neutral
+2018,Final,France,Croatia,4,2,Neutral,Neutral
+2022,Groups,Qatar,Ecuador,0,2,Home,Away
+2022,Groups,Senegal,Netherlands,0,2,Neutral,Neutral
+2022,Groups,Qatar,Senegal,1,3,Home,Away
+2022,Groups,Netherlands,Ecuador,1,1,Neutral,Neutral
+2022,Groups,Ecuador,Senegal,1,2,Neutral,Neutral
+2022,Groups,Netherlands,Qatar,2,0,Away,Home
+2022,Groups,England,Iran,6,2,Neutral,Neutral
+2022,Groups,USA,Wales,1,1,Neutral,Neutral
+2022,Groups,Wales,Iran,0,2,Neutral,Neutral
+2022,Groups,England,USA,0,0,Neutral,Neutral
+2022,Groups,Wales,England,0,3,Neutral,Neutral
+2022,Groups,Iran,USA,0,1,Neutral,Neutral
+2022,Groups,Argentina,Saudi Arabia,1,2,Neutral,Neutral
+2022,Groups,Mexico,Poland,0,0,Neutral,Neutral
+2022,Groups,Poland,Saudi Arabia,2,0,Neutral,Neutral
+2022,Groups,Argentina,Mexico,2,0,Neutral,Neutral
+2022,Groups,Poland,Argentina,0,2,Neutral,Neutral
+2022,Groups,Saudi Arabia,Mexico,1,2,Neutral,Neutral
+2022,Groups,Denmark,Tunisia,0,0,Neutral,Neutral
+2022,Groups,France,Australia,4,1,Neutral,Neutral
+2022,Groups,Tunisia,Australia,0,1,Neutral,Neutral
+2022,Groups,France,Denmark,2,1,Neutral,Neutral
+2022,Groups,Tunisia,France,1,0,Neutral,Neutral
+2022,Groups,Australia,Denmark,1,0,Neutral,Neutral
+2022,Groups,Germany,Japan,1,2,Neutral,Neutral
+2022,Groups,Spain,Costa Rica,7,0,Neutral,Neutral
+2022,Groups,Japan,Costa Rica,0,1,Neutral,Neutral
+2022,Groups,Spain,Germany,1,1,Neutral,Neutral
+2022,Groups,Japan,Spain,2,1,Neutral,Neutral
+2022,Groups,Costa Rica,Germany,2,4,Neutral,Neutral
+2022,Groups,Morocco,Croatia,0,0,Neutral,Neutral
+2022,Groups,Belgium,Canada,1,0,Neutral,Neutral
+2022,Groups,Belgium,Morocco,0,2,Neutral,Neutral
+2022,Groups,Croatia,Canada,4,1,Neutral,Neutral
+2022,Groups,Croatia,Belgium,0,0,Neutral,Neutral
+2022,Groups,Canada,Morocco,1,2,Neutral,Neutral
+2022,Groups,Switzerland,Cameroon,1,0,Neutral,Neutral
+2022,Groups,Brazil,Serbia,2,0,Neutral,Neutral
+2022,Groups,Cameroon,Serbia,3,3,Neutral,Neutral
+2022,Groups,Brazil,Switzerland,1,0,Neutral,Neutral
+2022,Groups,Serbia,Switzerland,2,3,Neutral,Neutral
+2022,Groups,Cameroon,Brazil,1,0,Neutral,Neutral
+2022,Groups,Uruguay,South Korea,0,0,Neutral,Neutral
+2022,Groups,Portugal,Ghana,3,2,Neutral,Neutral
+2022,Groups,South Korea,Ghana,2,3,Neutral,Neutral
+2022,Groups,Portugal,Uruguay,2,0,Neutral,Neutral
+2022,Groups,South Korea,Portugal,2,1,Neutral,Neutral
+2022,Groups,Ghana,Uruguay,0,2,Neutral,Neutral
+2022,Round of 16,Netherlands,USA,3,1,Neutral,Neutral
+2022,Round of 16,Argentina,Australia,2,1,Neutral,Neutral
+2022,Round of 16,France,Poland,3,1,Neutral,Neutral
+2022,Round of 16,England,Senegal,3,0,Neutral,Neutral
+2022,Round of 16,Japan,Croatia,1,1,Neutral,Neutral
+2022,Round of 16,Brazil,South Korea,4,1,Neutral,Neutral
+2022,Round of 16,Morocco,Spain,0,0,Neutral,Neutral
+2022,Round of 16,Portugal,Switzerland,6,1,Neutral,Neutral
+2022,Quarter-finals,Croatia,Brazil,1,1,Neutral,Neutral
+2022,Quarter-finals,Netherlands,Argentina,2,2,Neutral,Neutral
+2022,Quarter-finals,Morocco,Portugal,1,0,Neutral,Neutral
+2022,Quarter-finals,England,France,1,2,Neutral,Neutral
+2022,Semi-finals,Argentina,Croatia,3,0,Neutral,Neutral
+2022,Semi-finals,France,Morocco,2,0,Neutral,Neutral
+2022,Third place play-off,Croatia,Morocco,2,1,Neutral,Neutral
+2022,Final,Argentina,France,3,3,Neutral,Neutral
